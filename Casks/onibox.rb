@@ -1,6 +1,6 @@
 cask "onibox" do
-  version "1.0.53-1.14.5"
-  sha256 "5fc0dafef7a268b7270da178cfe90e9fa6d6f633d629d4a8c261e4eb16913883"
+  version "1.0.54-1.14.6"
+  sha256 "2148e1db3fffa565d7e0cb20a676e2bc3598e286551b8c4ca35854399600cfdd"
 
   url "https://github.com/onikyannn/homebrew-tap/releases/download/v#{version}/Onibox-#{version}-macOS-arm64.pkg"
 
